@@ -1,6 +1,11 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { getPaperHref, isPaperDraftVisible, siteData } from "../data/site";
+import {
+  getPaperHref,
+  isPaperComingSoonVisible,
+  isPaperDraftVisible,
+  siteData,
+} from "../data/site";
 
 const { meta, profile, research } = siteData;
 const structuredData = {
@@ -76,11 +81,11 @@ const structuredData = {
                   <p class="paper__link">
                     <a href={getPaperHref(paper.paperId)}>View paper</a>
                   </p>
-                ) : (
+                ) : isPaperComingSoonVisible(paper.paperId) ? (
                   <p class="paper__coming-soon">
                     <em>Draft coming soon!</em>
                   </p>
-                )}
+                ) : null}
               </article>
             ))
           }

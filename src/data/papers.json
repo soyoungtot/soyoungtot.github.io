@@ -10,7 +10,8 @@
     "title": "Human Capital Accumulation and Varsity Sports for College Athletes",
     "canonicalPath": "/papers/human-capital-varsity-sports.pdf",
     "sourceFile": "public/papers/human-capital-varsity-sports.pdf",
-    "status": "coming-soon"
+    "status": "coming-soon",
+    "displayComingSoon": false
   },
   "black-high-schools": {
     "title": "Black High Schools in the Segregated U.S. South",

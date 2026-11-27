@@ -6,6 +6,7 @@ export interface PaperRegistryEntry {
   sourceFile: string;
   status: "coming-soon" | "ready";
   displayDraft?: boolean;
+  displayComingSoon?: boolean;
 }
 
 export const paperRegistry = paperRegistryData as Record<
@@ -27,6 +28,10 @@ export function isPaperDraftVisible(paperId: PaperId): boolean {
   const paper = paperRegistry[paperId];
 
   return paper.status === "ready" && paper.displayDraft !== false;
+}
+
+export function isPaperComingSoonVisible(paperId: PaperId): boolean {
+  return paperRegistry[paperId].displayComingSoon !== false;
 }
 
 export function getPaperCanonicalUrl(paperId: PaperId): URL {
@@ -107,7 +112,7 @@ export const siteData = {
         "The Distributional Effects of State Investments in Less-Selective Public Colleges",
       coauthors: "with John Bound, Shwetha Raghuraman, and Andrew Simon",
       abstract:
-        "We study the effects of targeted state investments in less-selective public universities. We consider a performance-based funding reform in Michigan that steeply increased appropriations for non-research-intensive institutions compared to others, while limiting tuition growth. Using administrative data linking all Michigan public high-school graduates to their postsecondary outcomes, we implement a difference-in-differences design comparing enrollment and graduation across institution types before and after the reform. The policy raised the share of high school graduates who enroll in non-R1 universities by about 0.2 percentage points (approximately 2,300 students) per year and increased graduation by roughly half of this amount. We find that the effects are concentrated among higher-income and non-URM students. Finally, we use university-level data from IPEDS and student survey data from the NCES to consider how demand- and supply-side responses lead to these patterns across students.",
+        "We study the effects of targeted state investments in less-selective public universities. We consider a performance-based funding reform in Michigan that steeply increased appropriations for non-research-intensive institutions compared to others, while limiting tuition growth. Using administrative data linking all Michigan public high-school graduates to their post-secondary outcomes, we implement a difference-in-differences design comparing enrollment and graduation across institution types before and after the reform. The policy raised the share of high school graduates who enroll in non-R1 universities by about 0.2 percentage points (∼ 2300 students) year and increased graduation by roughtly half of this amount. We find that the effects are concentrated among higher-income and non-URM students. Finally, we use university level data from IPEDS and student survey data from the NCES to consider how demand and supply side responses lead to these patterns across students.",
       paperId: "distributional-effects-state-investments",
     },
     {
