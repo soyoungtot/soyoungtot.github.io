@@ -118,6 +118,8 @@ export const siteData = {
     {
       title: "Human Capital Accumulation and Varsity Sports for College Athletes",
       coauthors: "with Xiaomeng Li and Georgy Shukaylo",
+      abstract:
+        "Human capital is multidimensional, and investments in one dimension may come at the expense of investments in another when individuals face competing demands on their time. This paper examines how increased athletic commitments affect the accumulation of academic human capital among college student-athletes. Using administrative academic records and historical athletic schedules from a large public NCAA Division I university, we exploit unexpected deviations from anticipated postseason progression. We find that each additional unexpected day of postseason participation is associated with a reduction in term GPA. This negative relationship is concentrated among teams that advance further than expected, while unexpectedly early elimination is not associated with statistically significant changes in GPA. Using assignment-level data, we further find that assignments due after unexpected postseason wins are more likely to be submitted late and less likely to receive high scores.",
       paperId: "human-capital-varsity-sports",
     },
   ],
