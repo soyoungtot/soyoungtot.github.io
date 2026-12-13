@@ -101,19 +101,19 @@ export const siteData = {
       paperId: "health-insurance-fertility",
     },
     {
-      title: "Black High Schools in the Segregated U.S. South",
-      coauthors: "with Melvin Stephens, Jr.",
-      abstract:
-        "Educational access for Black Americans has historically lagged far behind that of Whites. In particular, only one in six counties in the segregated U.S. South had a Black high school in 1910. This paper examines the impact of the subsequent rapid spread of high schools over the next three decades on Black educational and economic outcomes using a newly compiled dataset of segregated Black high school openings. Leveraging variation in the timing and location of school openings, we find that high school exposure substantially increased the likelihood of attending high school and raised total years of schooling. We find that these increased educational levels significantly affected adult location and migration choices, occupational choices, and earnings.",
-      paperId: "black-high-schools",
-    },
-    {
       title:
         "The Distributional Effects of State Investments in Less-Selective Public Colleges",
       coauthors: "with John Bound, Shwetha Raghuraman, and Andrew Simon",
       abstract:
         "We study the effects of targeted state investments in less-selective public universities. We consider a funding reform in Michigan that steeply increased appropriations for non-research-intensive public institutions compared to others, while limiting tuition growth. Using administrative data linking all Michigan public high-school graduates to their post-secondary outcomes, we implement a difference-in-differences design comparing enrollment and graduation across institution types before and after the reform. The policy raised the relative share of high school graduates who enroll in non-R1 universities by about 0.2 percentage points per year and increased graduation by roughly half of this amount. Further analyses suggest that these enrollment changes reflect both negative effects of crowd-out from R1 universities who substitute away from in-state students, and positive effects of increased aid financed by the additional funding at non-R1s, highlighting an important trade-off of targeting the funding to less-selective institutions.",
       paperId: "distributional-effects-state-investments",
+    },
+    {
+      title: "Black High Schools in the Segregated U.S. South",
+      coauthors: "with Melvin Stephens, Jr.",
+      abstract:
+        "Educational access for Black Americans has historically lagged far behind that of Whites. In particular, only one in six counties in the segregated U.S. South had a Black high school in 1910. This paper examines the impact of the subsequent rapid spread of high schools over the next three decades on Black educational and economic outcomes using a newly compiled dataset of segregated Black high school openings. Leveraging variation in the timing and location of school openings, we find that high school exposure substantially increased the likelihood of attending high school and raised total years of schooling. We find that these increased educational levels significantly affected adult location and migration choices, occupational choices, and earnings.",
+      paperId: "black-high-schools",
     },
     {
       title: "Human Capital Accumulation and Varsity Sports for College Athletes",
